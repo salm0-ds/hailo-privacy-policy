@@ -1,7 +1,7 @@
 # Hailo Extension - Privacy Policy
 
-**Last Updated: [Current Date]**
-**Effective Date: [Publication Date]**
+**Last Updated: [08/04/2026]**
+**Effective Date: [08/04/2026]**
 
 ## 1. Introduction
 
@@ -224,7 +224,7 @@ We may update this Privacy Policy from time to time. Changes will be effective w
 
 If you have questions, concerns, or requests regarding this Privacy Policy or our privacy practices, please contact us at:
 
-**Email:** [Your Contact Email]
+**Email:** [hailo.team@proton.me]
 **Extension:** Hailo
 **Chrome Web Store:** [Link to extension page]
 
